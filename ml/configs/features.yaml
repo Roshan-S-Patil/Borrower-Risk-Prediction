@@ -1,0 +1,8 @@
+feature_version: v1
+groups:
+  financial: []   # e.g. leverage, interest_coverage, current_ratio
+  rating: []      # e.g. rating_notch, downgrades_6m
+  spread: []      # e.g. spread_bps, spread_change_3m
+  trend: []
+  events: []
+  missing: []

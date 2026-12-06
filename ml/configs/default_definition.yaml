@@ -1,0 +1,8 @@
+# Business-approved default definition: DRAFT
+horizon_months: 3
+qualifying_events:
+  - payment_default        # TODO confirm
+  - bankruptcy             # TODO confirm
+  - distressed_exchange    # TODO confirm
+  - rating_d_or_sd         # TODO confirm
+exclude_already_defaulted: true

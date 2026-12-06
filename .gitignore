@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+
+# Data and artifacts
+mlruns/
+mlartifacts/
+artifacts/
+*.pkl
+*.joblib
+
+# Node
+node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

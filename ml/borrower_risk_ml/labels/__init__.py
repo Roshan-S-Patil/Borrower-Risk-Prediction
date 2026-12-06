@@ -1,0 +1,1 @@
+"""Default events and labels."""

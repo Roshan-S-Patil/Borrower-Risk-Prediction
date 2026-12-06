@@ -1,0 +1,6 @@
+# Expert scorecard weights and risk-band thresholds: TODO
+factors: {}
+thresholds:
+  low: null
+  medium: null
+  high: null

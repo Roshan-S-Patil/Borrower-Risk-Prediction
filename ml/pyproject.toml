@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "borrower-risk-ml"
+version = "0.1.0"
+description = "Data pipeline and ML models for 3-month borrower Probability of Default"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "pandas>=2.1",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+    "shap>=0.45",
+    "mlflow>=2.12",
+    "sqlalchemy>=2.0",
+    "psycopg2-binary>=2.9",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jupyter", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["borrower_risk_ml*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
